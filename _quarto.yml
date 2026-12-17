@@ -3,6 +3,8 @@ project:
 
 website:
   title: "Shilpa Sharma"
+  resources:
+    - google7a93772a83afe1b6.html
 
   navbar:
     background: "#77BFAE"
