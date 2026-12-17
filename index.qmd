@@ -1,0 +1,230 @@
+
+---
+title: ""
+page-layout: full
+toc: false
+---
+
+<div class="academic-homepage">
+
+<!-- LEFT PROFILE COLUMN -->
+
+<div class="academic-profile">
+
+<img src="images/profile.jpg"
+     class="academic-photo"
+     alt="Shilpa Sharma">
+
+<h2>Shilpa Sharma</h2>
+
+<p class="profile-field">
+Applied Mathematics &amp;<br>
+Scientific Machine Learning
+</p>
+
+<hr>
+
+<p class="profile-position">
+Researcher<br>
+@ Helmholtz-Zentrum Dresden-Rossendorf (HZDR)
+</p>
+
+<div class="academic-contact">
+
+<a href="https://www.google.com/maps/search/Dresden+Germany">
+<i class="bi bi-geo-alt"></i> Dresden, Germany
+</a>
+
+<a href="mailto:r.shilpa.sharma19@gmail.com">
+<i class="bi bi-envelope"></i> Email
+</a>
+
+<a href="https://github.com/shilpaS96" target="_blank">
+<i class="bi bi-github"></i> GitHub
+</a>
+
+<!-- RIGHT CONTENT COLUMN 
+<a href="files/CV.pdf" target="_blank">
+<i class="bi bi-file-earmark-pdf"></i> Curriculum Vitae
+</a>
+-->
+
+</div>
+
+</div>
+
+
+<!-- RIGHT CONTENT COLUMN -->
+
+<div class="academic-intro">
+
+<h1>Welcome!</h1>
+
+<p class="academic-tagline">
+Mathematics · Computation · Scientific Discovery
+</p>
+
+<p>
+I am a Research Assistant at Helmholtz-Zentrum
+Dresden-Rossendorf (HZDR). My research focuses 
+on mathematical modelling,
+inverse problems, regularization, optimization, 
+and scientific machine learning.  
+I am currently investigating mathematical
+and computational approaches to inverse problems arising
+in Electrical Impedance Tomography.
+
+<!--
+<p>
+I am a researcher with a background in mathematics,
+scientific computing, and machine learning. My research
+interests lie at the intersection of mathematical modelling,
+inverse problems, optimization, and scientific machine learning.
+</p>
+
+<p>
+I am currently a Research Assistant at Helmholtz-Zentrum
+Dresden-Rossendorf (HZDR), where I investigate mathematical
+and computational approaches to inverse problems arising
+in Electrical Impedance Tomography.
+</p>
+
+<p>
+I am particularly interested in how mathematical structures
+and computational methods can help us understand complex
+physical and biological systems.
+</p>
+-->
+
+<div class="academic-buttons">
+
+<a href="research.html" class="academic-button primary-button">
+Explore my research ↗
+</a>
+
+<!-- RESEARCH INTERESTS 
+<a href="files/CV.pdf" class="academic-button secondary-button" download>
+Download CV ↓
+</a>
+-->
+
+</div>
+
+
+<!-- RESEARCH INTERESTS -->
+
+<section class="academic-section">
+
+<h2>Research Interests</h2>
+
+<div class="interest-grid">
+
+<div class="interest-item">Inverse Problems</div>
+
+<div class="interest-item">Applied Analysis &amp; PDEs</div>
+
+<div class="interest-item">Mathematical Optimization</div>
+
+<div class="interest-item">Scientific Machine Learning</div>
+
+<div class="interest-item">Mathematical Modelling</div>
+
+</div>
+
+</section>
+
+
+<!-- SELECTED RESEARCH -->
+
+<section class="academic-section">
+
+<h2>Selected Research</h2>
+
+<a href="research.html#electrical-impedance-tomography"
+   class="research-preview">
+
+<img src="images/eit.svg"
+     alt="Electrical impedance tomography reconstruction">
+
+<div>
+<h3>Electrical Impedance Tomography</h3>
+
+<p>
+Inverse problems, regularization, and
+physics-informed neural networks.
+</p>
+</div>
+
+</a>
+
+
+<a href="research.html#graph-neural-networks"
+   class="research-preview">
+
+<img src="images/gnn.svg"
+     alt="Graph neural network architecture">
+
+<div>
+<h3>Graph Neural Networks</h3>
+
+<p>
+Representation learning and graph-based
+embeddings of molecular structures.
+</p>
+</div>
+
+</a>
+
+
+<a href="research.html#mathematical-optimization"
+   class="research-preview">
+
+<img src="images/optimization.svg"
+     alt="Mathematical optimization and classification">
+
+<div>
+<h3>Mathematical Optimization</h3>
+
+<p>
+Sparse and robust learning, constrained optimization,
+and classification models.
+</p>
+</div>
+
+</a>
+
+<a href="research.html" class="academic-text-link">
+View all research projects →
+</a>
+
+</section>
+
+
+<!-- BEYOND RESEARCH -->
+
+<section class="academic-section">
+
+<h2>Beyond Research</h2>
+
+<p>
+Beyond my research, I enjoy teaching mathematics,
+exploring mathematical ideas, and discovering connections
+between different areas of mathematics.
+
+When I am not immersed in mathematics, you will often find me swimming or exploring hiking trails during the summer.
+</p>
+
+<!--
+<p>
+My mathematical journal is a growing collection of notes,
+proofs, derivations, and reflections on mathematical
+concepts that I find particularly interesting.
+</p>
+
+ Add your mathematical journal link when it is ready. -->
+
+</section>
+
+</div>
+
+</div>

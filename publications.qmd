@@ -1,0 +1,209 @@
+
+---
+title: ""
+page-layout: full
+toc: false
+---
+
+```{=html}
+<div class="publications-page">
+
+<h1>Publications &amp; Research Contributions</h1>
+
+<!-- WORK IN PROGRESS -->
+
+<h2 class="publication-category">Work in Progress</h2>
+
+<div class="publication-item">
+
+  <h3>
+    Sparsity Analysis and Feature Interpretation of
+    Electrical Impedance Tomography Using Principal
+    Component Analysis and Sparse Logistic Regression
+  </h3>
+
+  <p class="publication-authors">
+    <strong>S. Sharma</strong> et al.
+  </p>
+
+  <p class="publication-venue">
+    Manuscript in preparation
+  </p>
+
+</div>
+
+</div>
+
+
+<!-- CONFERENCE CONTRIBUTIONS -->
+
+<h2 class="publication-category">Conference Contributions</h2>
+
+<div class="publication-item">
+
+  <h3>
+    Jacobian-Initialized Parametric Physics-Informed Neural
+    Network for Anomaly Position and Size Estimation from
+    Simulated Electrical Impedance Tomography Data
+  </h3>
+
+  <p class="publication-authors">
+    <strong>S. Sharma</strong> et al.
+  </p>
+
+  <p class="publication-venue">
+    EUROSENSORS 2026, ETH Zürich, Switzerland
+  </p>
+
+  <p class="publication-note">
+    Peer-reviewed conference abstract and poster presentation
+  </p>
+
+  <div class="publication-links">
+    <a href="https://doi.org/10.5162/eurosensors2026/Mo-SML-04"
+       target="_blank">
+      DOI ↗
+    </a>
+    <span>·</span>
+    <a href="files/Eurosensors_2026_final.pdf" target="_blank">
+      View poster
+    </a>
+    <!--
+    <span>·</span>
+    <a href="research.html#physics-informed-neural-networks">
+      Research overview
+    </a>
+    -->
+  </div>
+
+</div>
+
+
+
+
+<!-- JOURNAL ARTICLES -->
+
+<h2 class="publication-category">Journal Articles</h2>
+
+<div class="publication-item">
+
+  <h3>Large Scale Least Squares Twin SVMs</h3>
+
+  <p class="publication-authors">
+    M. Tanveer, <strong>S. Sharma</strong>, K. Muhammad
+  </p>
+
+  <p class="publication-venue">
+    ACM Transactions on Internet Technology, 2020
+  </p>
+
+  <div class="publication-links">
+    <a href="https://doi.org/10.1145/3398379" target="_blank">
+      DOI ↗
+    </a>
+
+    <!--
+    <span>·</span>
+    <a href="research.html#mathematical-optimization">
+      Research overview
+    </a>
+    -->
+  </div>
+
+</div>
+
+
+<div class="publication-item">
+
+  <h3>Sparse Support Vector Machine with Pinball Loss</h3>
+
+  <p class="publication-authors">
+    M. Tanveer, <strong>S. Sharma</strong>,
+    R. Rastogi, P. Anand
+  </p>
+
+  <p class="publication-venue">
+    Transactions on Emerging Telecommunications Technologies, 2019
+  </p>
+
+  <div class="publication-links">
+    <a href="https://doi.org/10.1002/ett.3820" target="_blank">
+      DOI ↗
+    </a>
+
+    <!--
+    <span>·</span>
+    <a href="research.html#mathematical-optimization">
+      Research overview
+    </a>
+    -->
+  </div>
+
+</div>
+
+
+
+
+
+<!-- MASTER'S THESES -->
+
+
+<h2 class="publication-category">Master's Thesis</h2>
+
+<div class="publication-item">
+<!--
+  <h3>
+    SuperSweetNet: Computing Embeddings for Glycans
+    based on their Atomic Structure
+  </h3>
+
+  <p class="publication-authors">
+    <strong>S. Sharma</strong>
+  </p>
+
+  <p class="publication-venue">
+    Saarland University, Germany, 2024
+  </p>
+
+  <div class="publication-links">
+    <a href="research.html#graph-neural-networks">
+      Research overview
+    </a>
+  </div>
+
+</div>
+-->
+
+<div class="publication-item">
+
+  <h3>
+    Novel Support Vector Machine Algorithms
+    for Classification Problems
+  </h3>
+
+  <p class="publication-authors">
+    <strong>S. Sharma</strong>
+  </p>
+
+  <p class="publication-venue">
+    Indian Institute of Technology Indore, India, 2019
+  </p>
+
+  <div class="publication-links">
+    <a href="https://dspace.iiti.ac.in/bitstream/123456789/1782/1/MS_135_Shilpa_Sharma_1703141010.pdf" target="_blank">
+      PDF ↗
+    </a>
+    
+    <!--
+    <span>·</span>
+    <a href="research.html#mathematical-optimization">
+      Research overview
+    </a>
+    -->
+  </div>
+
+</div>
+
+
+
+```

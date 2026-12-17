@@ -1,0 +1,193 @@
+
+---
+title: ""
+page-layout: full
+toc: false
+---
+
+```{=html}
+<div class="teaching-page">
+
+<h1>Teaching</h1>
+
+<p class="teaching-introduction">
+I enjoy teaching mathematics and communicating mathematical
+ideas through intuitive explanations, rigorous reasoning,
+and problem-solving. My teaching experience includes
+undergraduate and graduate-level mathematics courses.
+</p>
+
+
+<!-- UNIVERSITY TEACHING -->
+
+<section class="teaching-section">
+
+<!--
+<h2>University Teaching</h2>
+-->
+
+<h3>Saarland University, Germany</h3>
+
+<p class="teaching-role">Teaching Assistant</p>
+
+<!--
+<p class="teaching-date">
+October 2022 – September 2024
+</p>
+-->
+
+
+<div class="teaching-courses">
+
+  <div class="teaching-course">
+    <i class="bi bi-book"></i>
+
+    <div>
+      <h4>Mathematics for Computer Scientists I </h4>
+
+      <p>Undergraduate · B.Sc.</p>
+
+      <p class="course-semester">
+        Winter Semester 2022/23
+      </p>
+    </div>
+
+  </div>
+
+
+  <div class="teaching-course">
+    <i class="bi bi-book"></i>
+
+    <div>
+      <h4>Mathematics for Computer Scientists II </h4>
+
+      <p>Undergraduate · B.Sc.</p>
+
+      <p class="course-semester">
+        Summer Semester 2023
+      </p>
+    </div>
+
+  </div>
+  
+  <!--
+  <div class="teaching-courses">
+  -->
+  <div class="teaching-course">
+    <i class="bi bi-book"></i>
+
+    <div>
+      <h4>Mathematics for Computer Scientists I </h4>
+
+      <p>Undergraduate · B.Sc.</p>
+
+      <p class="course-semester">
+        Winter Semester 2023/24
+      </p>
+    </div>
+
+  </div>
+
+
+  <div class="teaching-course">
+    <i class="bi bi-mortarboard"></i>
+
+    <div>
+      <h4>Machine Learning</h4>
+
+      <p>Graduate · M.Sc.</p>
+
+      <p class="course-semester">
+        Summer Semester 2024
+      </p>
+    </div>
+
+  </div>
+
+</div>
+
+
+
+<p>
+My responsibilities included conducting tutorials,
+leading mathematical problem-solving sessions,
+and supporting students in understanding theoretical
+concepts and their applications.
+</p>
+
+</section>
+
+
+<!-- PREVIOUS TEACHING EXPERIENCE 
+
+<section class="teaching-section">
+
+<h2>Previous Teaching Experience</h2>
+
+<h3>Mathematics Instructor</h3>
+
+<p class="teaching-role">Vnaya, India</p>
+
+<p class="teaching-date">
+September 2019 – February 2020
+</p>
+
+<p>
+I taught mathematics with an emphasis on conceptual
+understanding, mathematical reasoning, and problem-solving.
+</p>
+
+</section>
+-->
+
+<!-- TEACHING INTERESTS 
+
+<section class="teaching-section">
+
+<h2>Teaching Interests</h2>
+
+<div class="teaching-interest-grid">
+
+  <div>Mathematical Analysis</div>
+
+  <div>Linear Algebra</div>
+
+  <div>Mathematical Optimization</div>
+
+  <div>Numerical Mathematics</div>
+
+  <div>Mathematical Foundations of ML</div>
+
+  <div>Partial Differential Equations</div>
+
+</div>
+
+</section>
+-->
+
+<!-- MATHEMATICAL NOTES 
+
+<section class="teaching-section">
+
+<h2>Mathematical Notes &amp; Resources</h2>
+
+<p>
+Beyond formal teaching, I enjoy exploring mathematical
+ideas and developing intuitive explanations of mathematical
+concepts.
+</p>
+
+<p>
+My mathematical journal is a growing collection of notes,
+proofs, derivations, and reflections on topics in
+mathematics.
+</p>
+
+ Add your mathematical journal link here
+     when your journal is ready to publish. -->
+
+</section>
+
+</div>
+
+```
