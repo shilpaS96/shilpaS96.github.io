@@ -1,0 +1,723 @@
+
+/* =========================================
+   ACADEMIC HOMEPAGE
+   ========================================= */
+
+.academic-homepage {
+  --accent: #438f7c;
+  --accent-light: #edf5f1;
+  --border-color: #e2e5e3;
+  --muted-text: #666666;
+
+  display: grid;
+  grid-template-columns: 235px minmax(0, 1fr);
+  gap: 55px;
+
+  max-width: 1100px;
+  width: 100%;
+  margin: 55px auto 70px;
+  padding: 0 25px;
+
+  box-sizing: border-box;
+  align-items: start;
+}
+
+
+/* =========================================
+   LEFT PROFILE COLUMN
+   ========================================= */
+
+.academic-profile {
+  min-width: 0;
+}
+
+.academic-photo {
+  width: 100%;
+  max-width: 160px;
+  height: 178px;
+
+  object-fit: cover;
+  object-position: center;
+
+  border-radius: 15px;
+  display: block;
+
+  margin-bottom: 20px;
+}
+
+.academic-profile h2 {
+  font-size: 1.5rem;
+  font-weight: 650;
+  margin: 0 0 10px;
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.profile-field {
+  font-size: 0.95rem;
+  color: var(--muted-text);
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+
+.profile-position {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+
+.academic-profile hr {
+  border: 0;
+  border-top: 1px solid var(--border-color);
+  opacity: 1;
+  margin: 20px 0;
+}
+
+
+/* Contact information */
+
+.academic-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.academic-contact a {
+  font-size: 0.88rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.academic-contact i {
+  display: inline-block;
+  width: 20px;
+  color: var(--accent);
+}
+
+.academic-contact a:hover {
+  color: var(--accent);
+}
+
+
+/* =========================================
+   RIGHT CONTENT COLUMN
+   ========================================= */
+
+.academic-intro {
+  min-width: 0;
+}
+
+.academic-intro h1 {
+  font-size: 2.4rem;
+  font-weight: 650;
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.academic-tagline {
+  color: var(--accent);
+  font-size: 1.05rem;
+  font-weight: 500;
+  margin-bottom: 22px;
+}
+
+.academic-intro p {
+  font-size: 1rem;
+  line-height: 1.75;
+  margin-bottom: 15px;
+}
+
+
+/* =========================================
+   HOMEPAGE BUTTONS
+   ========================================= */
+
+.academic-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 22px 0 28px;
+}
+
+.academic-button {
+  display: inline-block;
+  font-size: 0.88rem;
+  font-weight: 500;
+
+  padding: 10px 17px;
+  border-radius: 7px;
+
+  text-decoration: none !important;
+  transition: background-color 0.2s ease;
+}
+
+.primary-button {
+  background-color: var(--accent-light);
+  color: #326b59 !important;
+  border: 1px solid #dcebe3;
+}
+
+.primary-button:hover {
+  background-color: #d7eae0;
+}
+
+.secondary-button {
+  border: 1px solid var(--border-color);
+  color: inherit !important;
+}
+
+.secondary-button:hover {
+  background-color: #f3f5f4;
+}
+
+
+/* =========================================
+   HOMEPAGE SECTIONS
+   ========================================= */
+
+.academic-section {
+  border-top: 1px solid var(--border-color);
+  padding-top: 22px;
+  margin-top: 27px;
+}
+
+.academic-section h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-top: 0;
+  margin-bottom: 18px;
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+
+/* =========================================
+   RESEARCH INTEREST CARDS
+   ========================================= */
+
+.interest-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.interest-item {
+  border: 1px solid var(--border-color);
+  border-radius: 7px;
+
+  background-color: #fafcfb;
+  padding: 12px 15px;
+
+  font-size: 0.9rem;
+  font-weight: 500;
+
+  transition: background-color 0.2s ease;
+}
+
+.interest-item:hover {
+  background-color: var(--accent-light);
+}
+
+
+/* =========================================
+   SELECTED RESEARCH PROJECTS
+   ========================================= */
+
+
+.research-preview {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding:  0;
+  margin-bottom: 10px;
+
+  border-radius: 8px;
+  text-decoration: none !important;
+  color: inherit !important;
+}
+
+.research-preview img {
+  width: 75px;
+  height: 75px;
+
+  object-fit: contain;
+  flex-shrink: 0;
+
+  border: none;
+  border-radius: 8px;
+  background-color: #f0f4f2;
+
+  margin: 0 !important;
+}
+
+.research-preview h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 0 0 5px 0;
+  padding: 0;
+  border: none;
+}
+
+.research-preview p {
+  font-size: 0.9rem;
+  color: #666666;
+  line-height: 1.4;
+  margin: 0 !important;
+  padding: 0;
+}
+
+.research-preview:hover {
+  background-color: #edf5f1;
+}
+
+
+
+/* =========================================
+   RESPONSIVE DESIGN FOR MOBILE
+   ========================================= */
+
+@media (max-width: 768px) {
+
+  .academic-homepage {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    margin-top: 25px;
+    padding: 0 15px;
+  }
+
+  .academic-profile {
+    text-align: center;
+  }
+
+  .academic-photo {
+    width: 170px;
+    height: 190px;
+    margin: 0 auto 15px;
+  }
+
+  .academic-contact {
+    align-items: center;
+  }
+
+  .academic-intro h1 {
+    font-size: 2rem;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .interest-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .research-preview {
+    gap: 12px;
+  }
+
+  .research-preview img {
+    width: 75px;
+    height: 65px;
+  }
+
+}
+
+.research-preview div {
+  margin: 0;
+  padding: 0;
+}
+
+.research-preview figure {
+  margin: 0 !important;
+}
+
+.research-preview .quarto-figure {
+  margin: 0 !important;
+}
+
+.research-preview + p {
+  margin: 0;
+  padding: 0;
+}
+
+.research-preview + p:empty {
+  display: none;
+}
+
+
+/* =========================================
+   PUBLICATIONS PAGE
+   ========================================= */
+
+.publications-page {
+  max-width: 1000px;
+  width: 100%;
+
+  margin: 40px auto 60px;
+  padding: 0 25px;
+
+  box-sizing: border-box;
+}
+
+
+/* Main page heading */
+
+.publications-page h1 {
+  font-size: 2rem;
+  font-weight: 650;
+
+  margin: 0 0 30px 0;
+  padding: 0;
+
+  border: none;
+}
+
+
+/* =========================================
+   PUBLICATION CATEGORY HEADINGS
+   ========================================= */
+
+.publications-page .publication-category {
+  color: #438f7c;
+
+  font-size: 1.2rem;
+  font-weight: 600;
+
+  margin: 30px 0 14px;
+  padding: 0;
+
+  border-bottom: none;
+}
+
+
+/* =========================================
+   INDIVIDUAL PUBLICATION
+   ========================================= */
+
+.publication-item {
+  padding: 14px 0 18px;
+  margin: 0;
+
+  border-bottom: 1px solid #e2e5e3;
+}
+
+
+/* Publication title */
+
+.publication-item h3 {
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1.55;
+
+  margin: 0 0 6px;
+  padding: 0;
+
+  border: none;
+}
+
+
+/* Author names */
+
+.publication-item .publication-authors {
+  font-size: 0.9rem;
+  line-height: 1.5;
+
+  margin: 0 0 3px;
+  padding: 0;
+}
+
+
+/* Journal or conference name */
+
+.publication-item .publication-venue {
+  font-size: 0.88rem;
+  font-style: italic;
+  color: #666666;
+
+  line-height: 1.5;
+  margin: 0 0 5px;
+  padding: 0;
+}
+
+
+/* Additional information */
+
+.publication-item .publication-note {
+  font-size: 0.85rem;
+  color: #777777;
+
+  margin: 0 0 5px;
+  padding: 0;
+}
+
+
+/* =========================================
+   PUBLICATION LINKS
+   ========================================= */
+
+.publication-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+
+  font-size: 0.85rem;
+  margin-top: 5px;
+}
+
+.publication-links a {
+  color: #438f7c;
+  text-decoration: none;
+}
+
+.publication-links a:hover {
+  text-decoration: underline;
+}
+
+.publication-links span {
+  color: #aaaaaa;
+}
+
+
+/* Remove the last horizontal line */
+
+.publication-item:last-child {
+  border-bottom: none;
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 768px) {
+
+  .publications-page {
+    margin: 25px auto 40px;
+    padding: 0 15px;
+  }
+
+  .publications-page h1 {
+    font-size: 1.7rem;
+  }
+
+  .publications-page .publication-category {
+    font-size: 1.1rem;
+  }
+
+  .publication-item h3 {
+    font-size: 1rem;
+  }
+
+}
+
+/* =========================================
+.publications-page {
+  border: 1px solid #e2e5e3;
+  border-radius: 14px;
+  padding: 30px;
+  background-color: #ffffff;
+}
+  ========================================= */
+
+
+/* =========================================
+   TEACHING PAGE
+   ========================================= */
+
+.teaching-page {
+  max-width: 1000px;
+  width: 100%;
+  margin: 40px auto 60px;
+  padding: 0 25px;
+  box-sizing: border-box;
+}
+
+
+/* Main page heading */
+
+.teaching-page h1 {
+  font-size: 2rem;
+  font-weight: 650;
+  margin: 0 0 20px;
+}
+
+
+/* Introductory text */
+
+.teaching-introduction {
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+
+/* =========================================
+   TEACHING SECTIONS
+   ========================================= */
+
+.teaching-section {
+  border-top: 1px solid #e2e5e3;
+  padding-top: 22px;
+  margin-top: 25px;
+}
+
+
+/* Section headings */
+
+.teaching-section h2 {
+  color: #438f7c;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin: 0 0 20px;
+  padding: 0;
+  border-bottom: none;
+}
+
+
+/* Institution and position */
+
+.teaching-section h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 5px;
+  border: none;
+}
+
+.teaching-section p {
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.teaching-section .teaching-role {
+  margin: 0 0 3px;
+  font-weight: 500;
+}
+
+.teaching-section .teaching-date {
+  color: #777777;
+  font-size: 0.88rem;
+  margin: 0 0 18px;
+}
+
+
+/* =========================================
+   UNIVERSITY COURSE CARDS
+   ========================================= */
+
+.teaching-courses {
+  border: 1px solid #e2e5e3;
+  border-radius: 10px;
+  padding: 5px 18px;
+  margin: 20px 0;
+}
+
+.teaching-course {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid #e2e5e3;
+}
+
+.teaching-course:last-child {
+  border-bottom: none;
+}
+
+
+/* Course icons */
+
+.teaching-course i {
+  color: #438f7c;
+  font-size: 1.5rem;
+  width: 30px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+
+/* Course title */
+
+.teaching-course h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 4px;
+  padding: 0;
+}
+
+
+/* Course level */
+
+.teaching-course p {
+  font-size: 0.85rem;
+  color: #777777;
+  margin: 0;
+}
+
+
+/* =========================================
+   TEACHING INTERESTS
+   ========================================= */
+
+.teaching-interest-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.teaching-interest-grid div {
+  padding: 12px 15px;
+  border: 1px solid #e2e5e3;
+  border-radius: 7px;
+  background-color: #fafcfb;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.teaching-interest-grid div:hover {
+  background-color: #edf5f1;
+}
+
+
+/* =========================================
+   MATHEMATICAL RESOURCE LINKS
+   ========================================= */
+
+.teaching-link {
+  color: #438f7c;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.teaching-link:hover {
+  text-decoration: underline;
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 768px) {
+
+  .teaching-page {
+    margin: 25px auto 40px;
+    padding: 0 15px;
+  }
+
+  .teaching-page h1 {
+    font-size: 1.7rem;
+  }
+
+  .teaching-interest-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .teaching-course {
+    gap: 12px;
+  }
+
+}
